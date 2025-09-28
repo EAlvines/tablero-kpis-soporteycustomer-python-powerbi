@@ -32,14 +32,8 @@ El reto principal era **unificar múltiples archivos Excel** generados mes a mes
 ---
 
 ## 🔄 Flujo de la Solución  
-
-1️⃣ Archivos Excel mensuales  
-              ⬇️  
-2️⃣ Python consolida y limpia los datos  
-              ⬇️  
-3️⃣ Se genera un dataset único de cada tipo de archivo excel  
-              ⬇️  
-4️⃣ Power BI construye el dashboard
+1. Archivo excel mensuales ➡️ 2. Python consolida y limpia los datos ➡️ 3. Se genera un dataset único de cada tipo de archivo excel ➡️ 4. Power BI construye el dashboard
+   
 ---
 
 ## 💡Valor para el Negocio
